@@ -1,0 +1,50 @@
+body{
+    background-color: #e8f4fc;
+    font-family: "Poppins", sans-serif;
+}
+
+.card{
+    width: 250px; 
+    background-color: white;
+    margin: 60px auto;
+    padding: 20px;
+    border: 2px solid gray;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.card h2{
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.job{
+    font-size: 20px;
+    font-weight: 400;
+    color: #b3068d;
+}
+
+.description{
+    font-size: 16px;
+    line-height: 25px;
+    color: rgb(15, 0, 0);
+}
+
+button{
+    background-color: #4482a1;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #6ab3e6;
+}
